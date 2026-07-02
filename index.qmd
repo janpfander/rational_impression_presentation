@@ -1,0 +1,151 @@
+---
+format:
+  revealjs:
+    theme: [dark, custom.scss]
+    smaller: true
+    slide-number: true
+    chalkboard: true
+    history: false
+    # incremental: true
+    # code-link: true
+    # embed-resources: true
+type: presentation
+toc: false
+bibliography:
+  - references.bib
+---
+
+```{r}
+#| label: setup
+#| include: false
+
+library(tidyverse)
+library(gt)
+library(kableExtra)
+library(readxl)
+library(wesanderson) # colours
+library(gghalves)
+library(broom)
+library(broom.mixed)
+library(ggpubr)
+```
+
+# The rational impression account of trust in science {style="text-align: center;"}
+
+**Talk subtitle**
+
+Jan Pfänder
+
+<br>
+
+*Venue / occasion*
+
+<br>
+
+<span style="font-size: 70%;">`r format(Sys.Date(), "%B %d, %Y")`</span>
+
+
+<!-- Institution logos, bottom corners -->
+::: {.absolute bottom="-200px" left="24%"}
+![](images/institut_jean_nicod.png){height="80px"}
+:::
+
+::: {.absolute bottom="-200px" right="24%"}
+![](images/ens.png){height="80px"}
+:::
+
+---
+
+## Overview
+
+::: {.columns style="font-size:1.2em;"}
+
+::: {.column width="30%"}
+[Part 1]
+
+<br>
+
+[Part 2]
+
+<br>
+
+[Part 3]
+:::
+
+::: {.column width="70%"}
+Motivation / the puzzle
+
+<br>
+
+The rational impression account
+
+<br>
+
+Predictions & evidence
+:::
+
+:::
+
+---
+
+::: {.big-center}
+A one-line statement that frames the talk...
+:::
+
+::: {.notes}
+Speaker notes: what you say out loud on this slide.
+:::
+
+# Part 1 <br> <br> Section title goes here
+
+---
+
+## A regular content slide
+
+- Point one
+- Point two [@allenEvaluatingFakeNews2020a]
+
+::: {.notes}
+Speaker notes.
+:::
+
+---
+
+::: {.columns}
+
+::: {.column}
+<!-- ![](images/left_figure.png) -->
+:::
+
+::: {.column}
+<!-- ![](images/right_figure.png) -->
+:::
+
+:::
+
+::: {.notes}
+Two-column figure comparison.
+:::
+
+---
+
+## Conclusion
+
+- Takeaway for this part
+
+# Part 2 <br> <br> Section title goes here
+
+---
+
+## Thank you!
+
+<!-- QR code / contact -->
+
+---
+
+## References
+
+::: {#refs}
+:::
+
+# Backup slides
