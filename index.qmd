@@ -1,5 +1,5 @@
 ---
-format:
+format: 
   revealjs:
     theme: [dark, custom.scss]
     smaller: true
@@ -11,13 +11,12 @@ format:
     # embed-resources: true
 type: presentation
 toc: false
-bibliography:
-  - references.bib
+bibliography: 
+  - references.bib 
 ---
 
 ```{r}
 #| label: setup
-#| include: false
 
 library(tidyverse)
 library(gt)
@@ -30,22 +29,23 @@ library(broom.mixed)
 library(ggpubr)
 ```
 
-# The rational impression account of trust in science {style="text-align: center;"}
+# A cognitive perspective on trust in science {style="text-align: center;"}
 
-**Talk subtitle**
+**PhD thesis defense**  
 
 Jan Pfänder
 
 <br>
 
-*Venue / occasion*
+*Supervised by* 
+
+Hugo Mercier & Kevin Arceneaux 
 
 <br>
 
-<span style="font-size: 70%;">`r format(Sys.Date(), "%B %d, %Y")`</span>
+<span style="font-size: 70%;">September 3, 2025</span>
 
 
-<!-- Institution logos, bottom corners -->
 ::: {.absolute bottom="-200px" left="24%"}
 ![](images/institut_jean_nicod.png){height="80px"}
 :::
@@ -54,6 +54,8 @@ Jan Pfänder
 ![](images/ens.png){height="80px"}
 :::
 
+
+
 ---
 
 ## Overview
@@ -61,27 +63,43 @@ Jan Pfänder
 ::: {.columns style="font-size:1.2em;"}
 
 ::: {.column width="30%"}
-[Part 1]
+[Chapter 1 & 2] 
 
 <br>
 
-[Part 2]
+[Chapters 3 & 4] 
 
 <br>
 
-[Part 3]
+[Chapter 5 & 6] 
+
+<br>
+
+[Chapter 7]
+
+<br>
+
+[Chapter 8] 
 :::
 
 ::: {.column width="70%"}
-Motivation / the puzzle
+Summary / Introduction 
 
 <br>
 
-The rational impression account
+Cognitive mechanisms to explain trust in science
 
 <br>
 
-Predictions & evidence
+Predictions of these mechanisms
+
+<br>
+
+Misinformation 
+
+<br>
+
+Conclusion 
 :::
 
 :::
@@ -89,24 +107,7 @@ Predictions & evidence
 ---
 
 ::: {.big-center}
-A one-line statement that frames the talk...
-:::
-
-::: {.notes}
-Speaker notes: what you say out loud on this slide.
-:::
-
-# Part 1 <br> <br> Section title goes here
-
----
-
-## A regular content slide
-
-- Point one
-- Point two [@allenEvaluatingFakeNews2020a]
-
-::: {.notes}
-Speaker notes.
+Trust in science matters...
 :::
 
 ---
@@ -114,32 +115,1151 @@ Speaker notes.
 ::: {.columns}
 
 ::: {.column}
-<!-- ![](images/left_figure.png) -->
+![](images/ipcc.png)
 :::
 
 ::: {.column}
-<!-- ![](images/right_figure.png) -->
+![](images/vaccine.jpg)
 :::
 
 :::
 
 ::: {.notes}
-Two-column figure comparison.
+A lack of trust in science entails social or individual cost.
+
+For example, if we don't trust climate scientists, this will have (and to some extent already has) disastrous consequences.
+
+Similarly, not trusting vaccines puts both ourselves and others at serious health risk.
+:::
+
+---
+
+::: {.big-center}
+Researchers are typically interested in why people do *NOT* trust science.
+:::
+
+---
+
+## A lack of trust in science is due to...
+
+::: {style="font-size: 1.3em"}
+
+::: {.fragment}
+- a **knowledge deficit**, <span style="font-size: 50%;">[@sturgisScienceSocietyReEvaluating2004]</span> 
+:::
+
+::: {.fragment}
+- certain **psychological traits**, such as Social Dominance Orientation, conspiratory thinking, hierarchical worldviews, <span style="font-size: 50%;">[@hornseyAttitudeRootsJiu2017a;@rutjensConspiracyBeliefsScience2022]</span>
+:::
+
+::: {.fragment}
+- **motivated reasoning**, i.e. selecting and interpreting information to match one’s existing beliefs or behaviors, <span style="font-size: 50%;">[@lewandowskyMotivatedRejectionScience2016; @lewandowskyWorldviewmotivatedRejectionScience2021]</span>
+:::
+
+::: {.fragment}
+- **misinformation**, <span style="font-size: 50%;">[@nationalacademiesofsciencesUnderstandingAddressingMisinformation2024; @scheufeleScienceAudiencesMisinformation2019; @druckmanThreatsSciencePoliticization2022]</span>
+:::
+
+::: {.fragment}
+- or due to people feeling **alienated** from modern and increasingly complex institutions. <span style="font-size: 50%;">[@gauchatCulturalAuthorityScience2011]</span> 
+:::
+
+:::
+
+---
+
+::: {.big-center}
+
+But:
+
+::: {.fragment}
+Across the globe, most people *do* tend to trust science. 
+:::
+
+:::
+
+---
+
+![[@colognaTrustScientistsTheir2025]](images/cologna_manylabs.png){fig-align="center"}
+
+::: {.absolute left="27%" bottom="3.5%" style="font-size:1.5em; color:black; z-index:9999;"}
+Low (1)
+:::
+
+::: {.absolute right="25%" bottom="3.5%" style="font-size:1.5em; color:black; z-index:9999;"}
+High (5)
+:::
+
+::: {.notes}
+A recent manylabs study that we contributed to measured trust in scientists across 68 countries. This graph shows the main result...
+:::
+
+# The puzzle of trust in science
+
+---
+
+## {.big-center}
+
+The literature focuses mostly on why people do not trust science.
+
+. . .
+
+Elevated public trust in science is considered the rational default state. 
+
+---
+
+## {.big-center}
+
+Only the "knowledge deficit" view (implicitly) offers an explanation. 
+
+. . .
+
+It suggests that if trust in science is rational, it should be caused mostly by knowledge and understanding of science.
+
+. . .
+
+But...
+
+:::{.notes}
+default state--it's the deviations that require an explanation
+:::
+
+---
+
+::::: {.columns style='display: flex !important; height: 90%;'}
+
+::: {.column width="20%" style='display: flex; justify-content: center; align-items: center;'}
+
+:::{.big-center}
+People don't know much about science
+:::
+
+:::
+
+::: {.column width="80%"}
+
+![[@nationalacademiesofsciencesengineeringandmedicineScienceLiteracyConcepts2016]](images/science_literacy.jpg)
+:::
+
+::::
+
+---
+
+::::: {.columns style='display: flex !important; height: 90%;'}
+
+::: {.column width="20%" style='display: flex; justify-content: center; align-items: center;'}
+
+:::{.big-center}
+
+For example...
+
+::: {.fragment}
+In 2014, only 51 % of U.S. adults (correctly) stated that electrons are smaller than atoms.
+:::
+
+::: {.fragment}
+(46% in the European Union in 2005)
+:::
+
+::: {.fragment}
+(28% in Japan in 2011)
+:::
+
+:::
+
+:::
+
+::: {.column width="80%"}
+
+![@nationalacademiesofsciencesengineeringandmedicineScienceLiteracyConcepts2016](images/science_literacy.jpg)
+:::
+
+::::
+
+---
+
+:::{.big-center}
+
+In 2020, only 
+
+"60% of U.S. adults could correctly note that a control group can be useful in making sense of study results." <span style="font-size: 50%;">[@nationalscienceboardnationalsciencefoundationScienceTechnologyPublic2024, p.24]</span> 
+
+:::
+
+--- 
+
+:::: {.big-center}
+
+Science knowledge is only weakly correlated with attitudes towards science in general. <span style="font-size: 50%;">[@allumScienceKnowledgeAttitudes2008]</span>   
+
+::: {.fragment}
+National average PISA scores are not correlated with national average trust in scientists. <span style="font-size: 50%;">[@colognaTrustScientistsTheir2025]</span>  
+:::
+
+::::
+
+---
+
+:::: {.big-center}
+
+Is public trust in science irrational?
+
+::: {.fragment fragment-index=1}
+If not because of knowledge and understanding, why do people trust science?
+:::
+
+::: {.notes}
+If we can answer this, this will likely also help us understand how to foster public trust in science
+:::
+
+::::
+
+
+# The rational impression account of trust in science
+
+---
+
+::: {.big-center}
+A cognitive model of how people come to trust science
+:::
+
+---
+
+## Two basic cognitive mechanisms
+
+::: {.fragment fragment-index=1 style="font-size:1.5em;"}
+::: {.fragment .highlight-blue fragment-index=6}
+1. People infer competence from possessing rare knowledge. [But while the impression of competence persists, people forget the specific knowledge. [Chapter 3]]{.fragment fragment-index="2"}
+:::
+:::
+
+::: {.fragment fragment-index=3 .fade-in-then-out style="font-size:30px;"}
+*For example, if a colleague at work fixes our computer, we might remember that they are competent, but not exactly how they fixed it.*
+:::
+
+::: {.fragment fragment-index=4 style="font-size:1.5em;"}
+2. People infer accuracy from consensus. [Chapter 4]
+:::
+
+::: {.fragment fragment-index=5 .fade-in-then-out style="font-size:30px;"}
+*For example, if we have to pick between two restaurants we don't know, but everyone we ask says that Restaurant A is better, we'll believe it is indeed better*
+:::
+
+::: {.notes}
+But: rare knowledge is only impressive if true...
+
+In the example with our colleague, we can evaluate that they are right, because we can see with our own eyes that our computer works after their fix. 
+
+But in the case of science, we cannot observe or interpret most of the results ourselves.
+
+So how do we know that scientists are right? 
+:::
+
+
+# [Chapter 3] <br> <br> Trusting but forgetting impressive science 
+
+::: {.absolute right="-10%" bottom="-10%" style="font-size:1em; z-index:9999; width:300px; white-space:normal;"}
+[@pfanderTrustingForgettingImpressive2025]
+:::
+
+::: {.absolute top="-5%" right="10%" .fragment .fade-in-then-out fragment-index=1}
+![Sophie de Rouilhan](images/sophie.jpg){height="150px"}
+:::
+
+::: {.absolute top="-5%" right="-10%" .fragment .fade-in-then-out fragment-index=1}
+![Hugo Mercier](images/hugo.jpg){height="150px"}
+:::
+
+---
+
+::: {.big-center}
+Two Studies
+
+696 participants from the UK 
+:::
+
+---
+
+## Study 1
+
+::::: {.columns style='display: flex !important; height: 90%;'}
+
+::: {.column .center-right width="50%" style="font-size:1em;"}
+
+Version A [(*less* impressive)]{.fragment fragment-index="3"}
+
+::: {.fragment fragment-index="1"}
+[...]
+
+>*"Sometimes entomologists study insects by observing them in the wild, sometimes they conduct controlled experiments in laboratories, to see for example how different environmental factors change the behavior of insects, or to track exactly the same insects over a longer period of time."*
+
+[...]
+:::
+
+:::
+
+::: {.column .center-right width="50%" style="font-size:1em;"}
+
+
+Version B [(*more* impressive)]{.fragment fragment-index="3"}
+
+::: {.fragment fragment-index="2"}
+[...]
+
+> *"Entomologists interested in how flies’ visual perception works have used special displays to present images for much less than the blink of an eye, electrodes to record how individual cells in the flies’ brain react, and ultra-precise electron microscopy to examine their eyes."*
+
+[...]
+:::
+
+:::
+
+::::
+
+--- 
+
+## {.big-center}
+
+
+Participants perceived the impressive texts as more impressive. 
+
+. . .
+
+This had an impact on their trust in the scientific discipline and their perceptions of the scientists' competence.
+
+---
+
+![](images/impressiveness_trust.png)
+
+:::{.notes}
+Participants who read the more impressive texts reported larger increases in trust in the discipline (e.g., entomology)...
+
+Scale: “Having read this text, would you agree that you trust the discipline of [archaeology/ entomology] more than you did before?” 
+
+[1 - Strongly disagree, 2 - Disagree, 3- Neither agree nor disagree, 4 - Agree, 5 - Strongly agree].
+:::
+
+---
+
+![](images/impressiveness_competence.png)
+
+:::{.notes}
+Participants who read the more impressive texts also reported perceiving the scientists (e.g., entomologists) as more competent afterwords
+
+Scale: “Would you agree that reading this text has made you think of [archaeologists/entomologists] as more competent than you thought before?” 
+[1 - Strongly disagree, 2 - Disagree, 3 - Neither agree nor disagree, 4 - Agree, 5 - Strongly agree]
+:::
+
+---
+
+## Study 2
+
+::: {.big-center}
+
+::: {.fragment}
+Participants read the impressive version of the texts from Study 1.
+:::
+
+::: {.fragment}
+Again, participants reported increased perceptions of trust and competence.
+:::
+
+:::
+
+---
+
+::: {.big-center}
+Then, right after, we asked participants to recall what they had read (open-ended question).
+
+::: {.fragment}
+Result: not much.
+:::
+:::
+
+---
+
+::: {.columns style='display: flex !important; height: 100%;'}
+
+::: {.column width="40%"}
+
+```{r knowledge-evaluation-grid, echo=FALSE}
+#| label: tbl-knowledge-evaluation-grid
+#| tbl-cap: "Recall evaluation grid"
+
+## Create the data frame with consistent row numbers
+new_table <- data.frame(
+  Archaeology = linebreak(c(
+  "1. Archaeologists can determine whether someone was male or female from their bones.",
+  "2. Archaeologists can determine how old someone was from their bones.",
+  "3. Archaeologists can determine whether someone suffered from a range of diseases from their bones.",
+  "4. Archaeologists can determine at what age someone stopped drinking their mother’s milk, based on the composition of their teeth.",
+  "5. The nerve controlling breathing is larger in humans than in apes. The canal containing that nerve is also larger in humans and Neanderthals than in apes.",
+  "6. The fact that the nerve controlling breathing is larger in humans is possibly due to the need for fine-grained control of breathing to speak.",
+  "7. Archaeologists determined that most Neanderthals were right-handed, based on analysis of Neanderthals’ tools.",
+  "8. Handedness is thought to be related to the evolution of language. This suggests that Neanderthals likely possessed a form of language."
+))
+) 
+
+table_output <- new_table %>%
+    gt() %>%
+    cols_label(
+      Archaeology = "Archaeology"
+    ) %>%
+    tab_source_note(md("For each knowledge element, participants could score a maximum of two points."))
+
+table_output
+```
+
+:::
+
+::: {.column width="70%" style='display: flex; justify-content: center; align-items: center;'}
+
+::: {.fragment}
+
+![](images/recall.png)
+
+:::
+:::
+
+:::
+
+::: {.notes}
+We built a grading grid and used ChatGPT (cross-validated with human evaluations) to assign scores. 
+
+mean = 32%, median= 29%
 :::
 
 ---
 
 ## Conclusion
 
-- Takeaway for this part
+::: {.big-center}
 
-# Part 2 <br> <br> Section title goes here
+::: {.fragment}
+When people read impressive scientific information, their trust in the scientific discipline increases.
+:::
+
+::: {.fragment}
+They then immediately forget most of the content. 
+:::
+
+:::
+
+::: {.notes}
+Not just any content, but content that likely was important in generating the impression.
+
+Maybe the knowledge that participants forget is not relevant for the impression. 
+
+Two arguments against this: 
+
+1. We also asked participants after the task to pick impressive information bits. Even among the subset of impressive bits (specific to each participant), they still forgot content 
+
+2. In a validation study, we gave the recalled text to another set of participants. They rated them as less impressive than the original text. 
+
+(if participants had retained all impressive information, and only strip down all the unimportant stuff, we would have predicted no difference). 
+:::
+
+---
+
+## Two basic cognitive mechanisms
+
+::: {style="font-size:1.5em;"}
+1. People infer competence from possessing rare knowledge. But while the impression of competence persists, people forget the specific knowledge [Chapter 3]
+:::
+
+::: {.fragment fragment-index=1 style="font-size:1.5em;"}
+::: {.fragment .highlight-blue fragment-index=2}
+2. People infer accuracy from consensus. [Chapter 4]
+:::
+:::
+
+
+
+# [Chapter 4] <br> <br> How wise is the crowd: <br> Can we infer people are accurate and competent merely because they agree with each other?
+
+::: {.absolute right="-3%" bottom="-3%" style="font-size:1em; z-index:9999; width:300px; white-space:normal;"}
+[@pfanderHowWiseCrowd2025]
+:::
+
+::: {.absolute top="-5%" right="10%" .fragment .fade-in-then-out fragment-index=1}
+![Benoît de Courson](images/benoit.jpg){height="150px"}
+:::
+
+::: {.absolute top="-5%" right="-10%" .fragment .fade-in-then-out fragment-index=1}
+![Hugo Mercier](images/hugo.jpg){height="150px"}
+:::
+
+---
+
+::::: {.columns style='display: flex !important; height: 90%;'}
+
+::: {.column width="40%" style='display: flex; justify-content: center; align-items: center; font-size:1.5em;'}
+
+Imagine that you live in ancient Egypt, and a fellow called Eratostenes claims the circumference of the earth is 252'000 stades (approximately 40'000 kilometers).
+
+:::
+
+::: {.column .center-right width="60%" style='display: flex; justify-content: center; align-items: center; font-size:1em;'}
+
+![](images/eratostenes.jpg)
+:::
+
+::::
+
+---
+
+::::: {.columns style='display: flex !important; height: 90%;'}
+
+::: {.column width="40%" style='display: flex; flex-direction: column; justify-content: center; align-items: center; font-size:1.5em;'}
+
+You know nothing about this man, the circumference of the Earth, or how one could measure such a thing. 
+
+::: {.fragment}
+As a result, might (mis)take Eratostenes for a pretentious loon.
+:::
+
+:::
+
+::: {.column .center-right width="60%" style='display: flex; justify-content: center; align-items: center; font-size:1em;'}
+
+![](images/eratostenes.jpg)
+:::
+
+::::
+
+---
+
+::::: {.columns style='display: flex !important; height: 90%;'}
+
+::: {.column width="40%" style='display: flex; flex-direction: column; justify-content: center; align-items: center; font-size:1.5em;'}
+
+But what if other scholars had arrived at very similar measurements, independently of Eratosthenes? 
+
+::: {.fragment}
+Or even if they had carefully checked his measurement, with a critical eye? 
+:::
+
+:::
+
+::: {.column .center-right width="60%" style='display: flex; justify-content: center; align-items: center; font-size:1em;'}
+
+![](images/eratostenes.jpg)
+:::
+
+::::
+
+::: {.notes}
+Wouldn't that give you enough ground to believe not only that the estimates might be correct, but also that Eratosthenes and his fellow scholars must be quite bright, to be able to achieve such a feat as measuring the Earth?
+:::
+
+---
+
+::: {.big-center}
+In simulations, we show that this inference--from agreement to both accuracy and competence--is, in fact, rational. 
+:::
+
+::: {.notes}
+The literature on wisdom of crowds has established that it is justified to infer accuracy from consensus...*assuming a certain competence of the individuals*. 
+
+In simulations, we show that this competence assumption is not needed.
+
+In fact, it is justified to infer both accuracy *and* competence from convergence, in many scenarios.
+
+The most important assumption underlying these simulations was that informants are not systematically biased, i.e. all of them share a tendency to be wrong.
+:::
+
+---
+
+::: {.big-center}
+6 Experiments
+
+1197 participants from the UK 
+:::
+
+---
+
+## {.big-center}
+
+We showed participants the results of several fictional scenarios, where individuals had made estimates (e.g. players in a game). 
+
+. . .
+
+Participants did not have any information on what the game was about or who the players were.
+
+---
+
+## {.big-center}
+
+Convergent
+
+![](images/consensus_convergent_example.png)
+
+. . .
+
+Divergent
+
+![](images/consensus_divergent_example.png)
+
+---
+
+::: {.big-center}
+Participants behaved as what was predicted to be rational by our simulations: 
+
+::: {.fragment}
+They rated more convergent groups as more likely to be accurate and to be competent.
+:::
+
+:::
+
+# Predictions of the rational impression account 
+
+---
+
+::: {.big-center}
+
+::: {.fragment .highlight-blue fragment-index=2}
+[Chapter 5] People should trust science more if they perceive it as more consensual and precise.
+:::
+
+::: {.fragment fragment-index=1}
+[Chapter 6] People who have been exposed to science (mostly during school) should trust most of science. 
+:::
+
+:::
+
+# [Chapter 5] <br> <br> The French trust more the sciences they perceive as precise and consensual
+
+::: {.absolute right="-10%" bottom="-10%" style="font-size:1em; z-index:9999; width:300px; white-space:normal;"}
+[@pfanderFrenchTrustMore2025]
+:::
+
+::: {.absolute top="-5%" right="-10%" .fragment .fade-in-then-out fragment-index=1}
+![Hugo Mercier](images/hugo.jpg){height="150px"}
+:::
+
+---
+
+::: {.big-center}
+A survey
+
+1012 participants (representative sample) from France
+:::
+
+---
+
+## {.big-center}
+
+We asked participants how consensual and precise they view
+
+. . .
+
+- science in general
+
+. . .
+
+- different scientific disciplines in particular. 
+
+. . .
+
+We also asked them about their trust. 
+
+---
+
+![](images/france_between.png)
+
+::: {.fragment .fade-out}
+<div style="position:absolute; top:0%; left:45%; width:50%; height:100%; background:#191919;"></div>
+:::
+
+---
+
+![](images/france_within.png)
+
+---
+
+::: {.big-center}
+
+**Predictions of the rational impression account:** 
+
+<br>
+
+[Chapter 5] People should trust science more if they perceive it as more consensual and precise.
+
+::: {.fragment .highlight-blue fragment-index=1}
+[Chapter 6] People who have been exposed to science (mostly during school) should trust most of science. 
+:::
+
+:::
+
+# [Chapter 6] <br> <br> Quasi-universal acceptance of basic science in the US
+
+::: {.absolute right="-10%" bottom="-10%" style="font-size:1em; z-index:9999; width:300px; white-space:normal;"}
+[@pfanderQuasiuniversalAcceptanceBasic2025]
+:::
+
+::: {.absolute top="-5%" right="10%" .fragment .fade-in-then-out fragment-index=1}
+![Lou Kerzreho](images/lou.jpg){height="150px"}
+:::
+
+::: {.absolute top="-5%" right="-10%" .fragment .fade-in-then-out fragment-index=1}
+![Hugo Mercier](images/hugo.jpg){height="150px"}
+:::
+
+---
+
+::: {.big-center}
+4 Studies (two on vaccine-skeptics)
+
+782 participants from the United States
+:::
+
+--- 
+
+## {.big-center}
+
+Even if most people tend to trust science...
+
+--- 
+
+:::{.big-center}
+Substantial minorities... 
+
+:::{.fragment}
+- say that they don't trust science in general, <span style="font-size: 50%;">[@wellcomeglobalmonitorWellcomeGlobalMonitor2018]</span>
+:::
+
+:::{.fragment}
+- or believe in conspiracy theories which reject the scientific consensus.
+:::
+
+:::{.fragment}
+::: {style="font-size:30px;"}
+*E.g., in 2023, 24% of Americans agreed that “climate change is a hoax and scientists touting its existence are lying”. <span style="font-size: 50%;">[@stockemerUnderstandingClimateChange2024]</span>*
+:::
+:::
+
+:::
+
+---
+
+## {.big-center}
+
+To which extent do these people reject scientific knowledge?
+
+---
+
+:::{.big-center}
+
+We asked participants basic science questions
+
+:::{.fragment}
+*E.g., “Are electrons smaller, larger, or the same size as atoms?”*
+:::
+
+:::
+
+---
+
+:::{.big-center}
+
+We then showed them the scientifically consensual answer, and in some studies also a short explanation, and links to sources. 
+
+:::{.fragment}
+Then we asked: “Do you accept this answer?”
+:::
+
+:::
+
+---
+
+:::{.big-center}
+We also asked: 
+
+:::{.fragment}
+"In general, would you say that you trust science a lot, some, not much, or not at all?"<span style="font-size: 50%;">[@wellcomeglobalmonitorWellcomeGlobalMonitor2018]</span>
+:::
+:::
+
+---
+
+
+![](images/quasi-universal_acceptance.png)
+
+::: {.fragment .fade-out}
+<div style="position:absolute; top:23%; left:10%; width:75%; height:63%; background:white;"></div>
+:::
+
+::: {.fragment .fade-out}
+<div style="position:absolute; top:23%; left:10%; width:57%; height:63%; background:white;"></div>
+:::
+
+::: {.fragment .fade-out}
+<div style="position:absolute; top:23%; left:10%; width:38%; height:63%; background:white;"></div>
+:::
+
+::: {.fragment .fade-out}
+<div style="position:absolute; top:23%; left:10%; width:19%; height:63%; background:white;"></div>
+:::
+
+::: {.notes}
+
+There is a relationship between knowledge and trust. But: 
+
+- Even the lowest decile in science knowledge, which on average answered correctly only on 20 % of the questions, had an average acceptance rate of 91.7 %.
+
+- 
+:::
+
+---
+
+## Conclusion
+
+::: {.big-center}
+
+::: {.fragment}
+In the US, essentially everyone accepts basic science knowledge.
+:::
+
+::: {.fragment}
+Participants who were convinced that climate change due to fossil emissions is a hoax (11 % of participants) had an acceptance rate of **92 %**.
+:::
+
+::: {.fragment}
+Even participants who strongly believed that the earth is flat (4 % of participants) had an acceptance rate of **87 %**
+:::
+
+:::
+
+:::{.notes}
+This suggests in many instances, science rejection might have nothing to do with how people evaluate the underlying science.
+
+Instead, other factors (e.g. political ideology) motivate people to reject specific science beliefs. 
+:::
+
+
+# [Chapter 7] <br> <br> Spotting False News and Doubting True News, A Meta-Analysis of News Judgments
+
+::: {.absolute right="-10%" bottom="-10%" style="font-size:1em; z-index:9999; width:300px; white-space:normal;"}
+[@pfanderSpottingFalseNews2025]
+:::
+
+::: {.absolute top="-5%" right="-10%" .fragment .fade-in-then-out fragment-index=1}
+![Sacha Altay](images/sacha.jpg){height="150px"}
+:::
+
+---
+
+![](images/worry_misinfo.png){width="100%"}
+
+:::{.notes}
+At least since 2016--with the election of Donald Trump and Brexit--people generally worry about people believing misinformation.
+:::
+
+---
+
+## {.big-center}
+
+There has been a lot of research on people's belief in misinformation
+
+---
+
+![[@pennycookPracticalGuideDoing2021]](images/example-item2.jpg){fig-align="center" width="100%"}
+
+:::{.notes}
+In these studies, news are presented as they often appear on social media (picture, source or not, headline, sometimes a short lede)
+:::
+
+---
+
+![[@pennycookPracticalGuideDoing2021]](images/example-item.jpg){width="100%"}
+
+---
+
+::: {.big-center}
+A meta-analysis
+
+67 papers
+
+194'438 participants
+
+303 effect sizes 
+
+40 countries
+:::
+
+---
+
+![](images/map.png)
+
+---
+
+## {.big-center}
+
+Discernment = Accuracy(true news) − Accuracy(false news)
+
+---
+
+::: {.big-center}
+For 298 of the 303 effect sizes, people rated true news as (a lot) more accurate than false news
+:::
+
+---
+
+![](images/forest_discernment.png){width="100%" style="background:white;" fig-align="center"}
+
+---
+
+## {.big-center}
+
+On the whole, people did well in discerning true from false news…
+
+. . .
+
+but of course they still made some errors.
+
+---
+
+![](images/descriptive.png){width="100%"}
+
+---
+
+## {.big-center}
+
+Skepticism bias = Error(true news) - Error(false news)
+
+---
+
+::: {.big-center}
+For 203 of 303 effect sizes, people made (slightly) more errors on true news than on false news. 
+:::
+
+---
+
+![](images/forest_skepticism.png){width="100%" style="background:white;" fig-align="center" }
+
+---
+
+## Conclusion 
+
+::: {.big-center}
+
+::: {.fragment}
+People discern rather well between true and false news.
+:::
+
+::: {.fragment}
+If they err, they tend to be more skeptical of true news than gullible towards false news.
+:::
+
+:::
+
+---
+
+## Conclusion 
+
+::: {.big-center}
+
+Misinformation (especially coming from elites) is a problem.
+
+::: {.fragment}
+But people *not* believing true information might be the more pressing problem.
+:::
+
+:::
+
+---
+
+![[@newmanReutersInstituteDigital2018]](images/reuters_2018.png){fig-align="center" width="100%"}
+
+:::{.notes}
+Something that is sometimes overseen: people don't seem to trust news a whole lot - which is problematic given that most news are true
+:::
+
+# General conclusion
+
+---
+
+## {.big-center}
+
+Most people trust science at least to some extent.
+
+. . .
+
+Yet, they don’t understand or know much about science.
+
+---
+
+## {.big-center}
+
+The rational impression account:
+
+. . .
+
+When exposed to science, people rationally develop a positive impression of science–in particular of the competence of scientists--by
+
+. . .
+
+- inferring competence from possessing rare knowledge,
+
+. . .
+
+- and by inferring accuracy from consensus.
+
+. . .
+
+However, they forget most of the information that gave rise to this impression.
+
+---
+
+## {.big-center}
+
+This account can make sense of two facts that appear conflicting:
+
+. . .
+
+1. Science knowledge is only a weak predictor of trust in science. <span style="font-size: 50%;">[@allumScienceKnowledgeAttitudes2008]</span>
+
+. . .
+
+2. Education--in particular science education--is the strongest predictor of trust in science. <span style="font-size: 50%;">[@noyScienceGoodEffects2019; @wellcomeglobalmonitorWellcomeGlobalMonitor2018]</span>
+
+---
+
+## {.big-center}
+
+According to the rational impression account, education mostly works by fostering (rational) impressions. 
+
+. . .
+
+This does not require building a profound understanding of science, or a long-term memory of certain science facts.
+
+# Limitations
+
+---
+
+## {.big-center}
+
+The rational impression account explains trust--*not distrust*.
+
+. . .
+
+Even people who trust most scientific knowledge can still distrust science on specific instances for many reasons...
+
+---
+
+## {.big-center}
+
+For example, because some knowledge is perceived as particularly inconvenient, 
+
+::: {.fragment fragment-index=1 .fade-in-then-out style="font-size:30px;"}
+*E.g., knowledge of climate change which would urge us to change our behavior*
+:::
+
+::: {.fragment fragment-index=2}
+or because it is rejected by other authorities–political, religious–which people trust.
+:::
+
+::: {.fragment fragment-index=3 .fade-in-then-out style="font-size:30px;"}
+*E.g., the rejection of evolution among many religious communities*
+:::
+
+---
+
+## {.big-center}
+
+Just because there is a rational explanation for trust, distrust does not need to be irrational.
+
+---
+
+## {.big-center}
+
+Some groups have been systematically neglected or ill-treated by science, e.g., African Americans. <span style="font-size: 50%;">[@brandtRacismResearchCase1978; @scharffMoreTuskegeeUnderstanding2010]</span> 
+
+. . .
+
+Some people--even if they believe scientists are competent--can have reason to suspect that scientists don't have their best interest at heart. 
+
+. . .
+
+::: {style="font-size:30px;"}
+*E.g., people who feel a general alienation from institutions, for instance due to rising inequality <span style="font-size: 50%;">[@gauchatCulturalAuthorityScience2011]</span>*
+:::
+
+
+::: {.notes}
+the tragically famous Tuskegee syphilis study 
+:::
+
+---
+
+## {.big-center}
+
+The rational impression account is only a micro-level explanation.
+
+. . .
+
+It should be seen as complementary with macro-level (historical, sociological or political) explanations of trust in science.
+
+. . .
+
+::: {style="font-size:30px;"}
+*E.g., the political forces that led to the development of universal science education in many countries <span style="font-size: 50%;">[@childsCurriculumDevelopmentScience2015]</span>*
+:::
+
+# Implications
+
+---
+
+## {.big-center}
+
+Science communication fosters trust in science.
+
+. . .
+
+Education has a positive impact even if it does not result in long-term memory of scientific facts or in an in-depth understanding of science. 
+
+---
+
+## {.big-center}
+
+But...
+
+---
+
+## {.big-center}
+
+Science communication should *not* stress consensus and impressiveness at all costs
+
+. . .
+
+- Transparency about uncertainty is crucial for a lasting trust relationship between science and the public <span style="font-size: 50%;">[@druckmanCommunicatingPolicyRelevantScience2015; @petersenTransparentCommunicationNegative2021]</span>
+
+. . .
+
+- Intellectual humility has been shown to increase trust in scientists <span style="font-size: 50%;">[@koetkeEffectSeeingScientists2024]</span>
+
+---
+
+## {.big-center}
+
+Ultimately, doing better science will foster trust in science.
+
+. . .
+
+For example, people value open-science practices. <span style="font-size: 50%;">[@songTrustingShouldersOpen2022]</span>
+
+. . .
+
+These practices lead to more robust and consensual scientific findings.
+
+. . .
+
+::: {style="font-size:30px;"}
+*E.g., mandatory pre-registration for clinical trials <span style="font-size: 50%;">[@kaplanLikelihoodNullEffects2015]</span>*
+:::
 
 ---
 
 ## Thank you!
-
-<!-- QR code / contact -->
 
 ---
 
@@ -149,3 +1269,102 @@ Two-column figure comparison.
 :::
 
 # Backup slides
+
+# [Chapter 4] <br> <br> How wise is the crowd: <br> Can we infer people are accurate and competent merely because they agree with each other?
+
+::: {.absolute right="-3%" bottom="-3%" style="font-size:1em; z-index:9999; width:300px; white-space:normal;"}
+[@pfanderHowWiseCrowd2025]
+:::
+
+---
+
+![](images/consensus_simulations.png){width="100%"}
+
+---
+
+![](images/consensus_stimulus-exp4.png){width="100%"}
+
+
+# [Chapter 7] <br> <br> Spotting False News and Doubting True News, A Meta-Analysis of News Judgments
+
+::: {.absolute right="-10%" bottom="-10%" style="font-size:1em; z-index:9999; width:300px; white-space:normal;"}
+[@pfanderSpottingFalseNews2025]
+:::
+
+## {.big-center}
+
+The vast majority of the studies relied on a hand full of fact-checked items (Snopes, PolitiFact etc.) selected by the researchers.
+
+. . .
+
+Only in 3 papers, the researchers automatically scraped news...
+
+---
+
+![](images/forest-automated.png){width="70%"}
+
+:::{.notes}
+The Garret study has been a longitudinal study and therefor provides many, many effect sizes. 
+:::
+
+---
+
+## {.big-center}
+
+There might be a bias in the selection of news items that researchers use.
+
+People might appear more skeptical in misinformation studies than would be in the real world. 
+
+. . .
+
+But this does not change the broad conclusions... 
+
+:::{.notes}
+It is important to keep in mind that these are only 3 of more than 60 papers, all in the US. If they don't suffer from researcher selection bias of news items, they are not representative in many other ways...
+:::
+
+---
+
+## {.big-center}
+
+Even assuming that people are slightly more gullible than skeptical...
+
+. . .
+
+- people consume very little information in general 
+
+. . .
+
+- among this information, the share of misinformation very small
+
+---
+
+## {.big-center}
+
+For example... 
+
+- In the U.S., misinformation represents 1% of the news consumption and 0.15% of Americans’ daily media diet. <span style="font-size: 50%;">[@allenEvaluatingFakeNews2020a]</span>
+
+. . .
+
+- In France, misinformation represents 5% of the news consumption and 0.16% of people’s connected time. <span style="font-size: 50%;">[@cordonierHowFrenchInform2021]</span>
+
+::: {.notes}
+Using these base rates of information consumption, people being skeptical might be the more important issue
+:::
+
+---
+
+![[@acerbiResearchNoteFighting2022]](images/exposure_misinformation.png){fig-align="center" width="100%"}
+
+---
+
+![[@newmanReutersInstituteDigital2024]](images/reuters_interest_2024.png){fig-align="center" width="100%"}
+
+:::{.notes}
+In 2017, 63% of people said they were very or extremely interested in the news.
+
+In 2024, this number was down to 46%.
+:::
+
+

@@ -3,4 +3,10 @@ title: "About"
 bibliography: references.bib
 ---
 
-About this talk.
+About this site
+
+```{r}
+1 + 1
+```
+
+@allenEvaluatingFakeNews2020a @cordonierHowFrenchInform2021 @newmanReutersInstituteDigital2024 @acerbiResearchNoteFighting2022 @noyScienceGoodEffects2019
